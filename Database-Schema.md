@@ -23,25 +23,34 @@
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
+| block_id | integer | not null, fk |
 | number | integer | not null |
+
+* `block_id` references `block` table
 
 ## Day
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
+| week_id | integer | not null, fk |
 | number | integer | not null |
 | notes | text(400) | |
 | date | datetime | not null |
+
+* `week_id` references `week` table
 
 ## Exercise
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
+| day_id | integer | not null, fk |
 | name | string | not null |
 | weight | integer | not null |
 | sets | integer | not null |
 | reps | integer | not null |
 | rpe | integer | not null |
+
+* `day_id` references `day` table
 
 ## Chat
 | Column Name | Data Type | Details |
