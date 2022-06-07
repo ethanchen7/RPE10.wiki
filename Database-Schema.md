@@ -8,3 +8,49 @@
 | last_name    | string(40)    | not null |
 | email       | string     | unique, not null |
 | hashedPassword    | string  | not null |
+
+## Block
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| name | string(40) | |
+| number | integer | not null |
+
+## Week
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| number | integer | not null |
+
+## Day
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| number | integer | not null |
+| notes | text(400) | |
+| date | datetime | not null |
+
+## Exercise
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| name | string | not null |
+| weight | integer | not null |
+| sets | integer | not null |
+| reps | integer | not null |
+| rpe | integer | not null |
+
+## Chat
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| room_id | integer | not null |
+| user_id | integer | not null |
+| message | string | not null |
+| created_at | datetime | not null |
+
+## Room 
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| user_id | integer | not null |
