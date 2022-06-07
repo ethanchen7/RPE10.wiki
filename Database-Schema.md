@@ -1,4 +1,4 @@
-![capstone (1)](https://user-images.githubusercontent.com/60331384/172293367-ded67860-83b5-4484-a58f-9728490ebf85.png)
+![capstone (2)](https://user-images.githubusercontent.com/60331384/172295834-51c3987f-9473-4a7b-a266-1f82be2b18b4.png)
 
 ## User
 | Column Name | Data Type | Details |
