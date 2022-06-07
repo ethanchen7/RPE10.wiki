@@ -1,3 +1,10 @@
+## User Account Creation, Log In, Log Out
+* Users can create an account
+* Users can log in and log out
+* All features are only usable to logged in users
+* Logged in users are redirected to their dashboard
+* Logged out users are redirected to the splash page
+
 ## Blocks
 * Users can CRUD training blocks, which serve as training periodization to group up specific phases of a training cycle
 * Blocks are number-ordered, indexed from 1.
