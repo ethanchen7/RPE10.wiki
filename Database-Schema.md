@@ -52,6 +52,15 @@
 
 * `day_id` references `day` table
 
+## Notes
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| day_id | integer | not null, fk |
+| content | text | |
+
+* `day_id` references `day` table
+
 ## Chat
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
