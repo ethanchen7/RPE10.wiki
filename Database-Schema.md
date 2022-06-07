@@ -61,6 +61,14 @@
 
 * `day_id` references `day` table
 
+## Room 
+| Column Name | Data Type | Details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| user_id | integer | not null |
+
+* `user_id` references `users` table
+
 ## Chat
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
@@ -70,8 +78,7 @@
 | message | string | not null |
 | created_at | datetime | not null |
 
-## Room 
-| Column Name | Data Type | Details |
-| ----------- | --------- | ------- |
-| id          | integer   | pk, not null |
-| user_id | integer | not null |
+* `room_id` references `room` table
+* `user_id` references `users` table
+
+
