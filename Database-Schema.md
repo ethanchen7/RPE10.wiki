@@ -1,4 +1,4 @@
-![capstone (2)](https://user-images.githubusercontent.com/60331384/172295834-51c3987f-9473-4a7b-a266-1f82be2b18b4.png)
+![capstone](https://user-images.githubusercontent.com/60331384/172437537-cf47ce15-4c7b-4dd3-9f8d-89f5e375c78b.png)
 
 ## User
 | Column Name | Data Type | Details |
@@ -15,7 +15,6 @@
 | id          | integer   | pk, not null |
 | user_id | integer | not null, fk |
 | name | string(40) | |
-| number | integer | not null |
 
 * `user_id` references `user` table
 
@@ -24,7 +23,7 @@
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
 | block_id | integer | not null, fk |
-| number | integer | not null |
+| start_date | datetime | not null |
 
 * `block_id` references `block` table
 
@@ -33,9 +32,7 @@
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
 | week_id | integer | not null, fk |
-| number | integer | not null |
 | notes | text(400) | |
-| date | datetime | not null |
 
 * `week_id` references `week` table
 
@@ -49,15 +46,6 @@
 | sets | integer | not null |
 | reps | integer | not null |
 | rpe | integer | not null |
-
-* `day_id` references `day` table
-
-## Notes
-| Column Name | Data Type | Details |
-| ----------- | --------- | ------- |
-| id          | integer   | pk, not null |
-| day_id | integer | not null, fk |
-| content | text | |
 
 * `day_id` references `day` table
 
