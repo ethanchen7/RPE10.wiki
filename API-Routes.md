@@ -13,4 +13,6 @@ RPE10 uses the following API routes:
 ## Blocks
 * `GET /api/blocks/`
 * `GET /api/blocks/:blockId`
-* `POSt /api/blocks/`
+* `POST /api/blocks/`
+* `PUT /api/blocks/:blockId`
+* `DELETE /api/blocks/:blockId`
