@@ -13,8 +13,11 @@
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
+| user_id | integer | not null |
 | name | string(40) | |
 | number | integer | not null |
+
+* `**user_id**` references `**user**` table
 
 ## Week
 | Column Name | Data Type | Details |
