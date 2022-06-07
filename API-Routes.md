@@ -1,1 +1,16 @@
-GET
+RPE10 uses the following API routes:
+
+## Authentication
+* `GET /api/auth/`
+* `POST /api/auth/login`
+* `GET /api/auth/logout`
+* `POST /api/auth/signup`
+* `GET /api/auth/unauthorized`
+
+## Users
+* `PUT /api/users/:userId`
+
+## Blocks
+* `GET /api/blocks/`
+* `GET /api/blocks/:blockId`
+* `POSt /api/blocks/`
