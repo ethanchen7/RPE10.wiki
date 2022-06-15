@@ -21,26 +21,19 @@ As a current and logged in user...
 As a current and logged in user...
 * C: I want to be able to create training days, so that I can categorize my exercises and lay out training sessions for each day.
 * R: I want to be able to view my training days, so that I know what exercises to train on that day.
-* U: I want to be able to update the training days, so that I can change any exercises for most optimal training results.
+* U: I want to be able to update the training days, specifically the notes, so that I can leave any thoughts or things I want to keep in my mind about the exercises for that day.
 * D: I want to be able to delete training days, so that I can remove them from the training week.
 
 ## Exercises
 As a current and logged in user...
 * C: I want to be able to create exercises, so that I can view what exercises to train within that block.
 * R: I want to be able to to view my exercises, so that I know what to train on that day.
-* U: I want to be able to do update my exercises, so that I can update the repetitions or sets for that day.
+* U: I want to be able to do update my exercises, so that I can update the name of the exercise, or the weight, repetitions or sets for that day. I also want to be able to adjust the expected RPE of that exercise.
 * D: I want to be able to delete my exercises, so that I can remove them from that training day.
-
-## Notes
-As a current and logged in user...
-* C: I want to be able to create notes, so that I can reflect on my training session for the day.
-* R: I want to be able to to view my notes, so that I can see how the training session went that day and understand what I need to improve on.
-* U: I want to be able to do update my notes, so that I can update any thoughts I had for that training session.
-* D: I want to be able to delete my notes, so that I can remove them from that training day.
 
 ## Performance Summary 
 As a current and logged in user...
-* R: I want to be able to view my training progression and statistics on the home page, so that I can see the effectiveness of my programming and gain insight into how my programming will benefit me in my fitness journey.
+* R: I want to be able to view my average volume and RPE statistics on the home page, so that I can see the effectiveness of my programming and gain insight into how my programming will benefit me in my fitness journey.
 
 ## Chat
 As a current and logged in user...
