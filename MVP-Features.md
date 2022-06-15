@@ -29,11 +29,12 @@
 
 ## Exercises
 * Users can CRUD training exercises, which contain details such as name, weight, reps, sets, and intended RPE. 
+* Users cannot create more than 8 exercises in one day.
 
 ## Performance Summary
-* Users can see their training volume progression by block on the home page, in the form of a line graph.
-  * Volume is calculated by multiplying reps by sets and adding up each day and weeks.
-* Users can see their average RPE across a training block on the home page, in the form of charts.
+* Users can see their training volume progression by block on the home page, in the form of a bar graph.
+  * Volume is calculated by multiplying reps by sets by weight and averaging them across days in a week.
+* Users can see their average RPE across a training block on the home page, in the form of a line graph.
   * RPE is averaged across each week in a training block.
 
 
