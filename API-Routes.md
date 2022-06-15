@@ -8,20 +8,30 @@ RPE10 uses the following API routes:
 * `GET /api/auth/unauthorized`
 
 ## Users
-* `PUT /api/users/:userId`
+* `GET /api/users/`
+* `GET /api/users/:id`
+* `PUT /api/users/:id`
+* `POST /api/users/:id/block`
 
 ## Blocks
-* `GET /api/blocks/`
-* `GET /api/blocks/:blockId`
-* `POST /api/blocks/`
-* `PUT /api/blocks/:blockId`
-* `DELETE /api/blocks/:blockId`
+* `GET /api/block/:id`
+* `PUT /api/block/:id`
+* `DELETE /api/block/:id`
+* `POST /api/block/:id/weeks`
 
-## Notes
-* `GET /api/notes/:noteId`
-* `POST /api/notes/`
-* `PUT /api/notes/:noteId`
-* `DELETE /api/notes/:noteId`
+## Weeks
+* `GET /api/week/:id`
+* `DELETE /api/week/:id`
+* `POST /api/week/:id/days`
 
-## Chat
-* `POST /api/chat`
+## Days
+* `GET /api/day/:id`
+* `POST /api/day/:id`
+* `PUT /api/day/:id`
+* `DELETE /api/day/:id`
+* `POST /api/day/:id/exercises`
+
+## Exercises
+* `GET /api/exercise/:id`
+* `PUT /api/exercise/:id`
+* `DELETE /api/exercise/:id`
